@@ -9,6 +9,13 @@ I am a passionate IT student at Xavier University - Ateneo de Cagayan, driven by
 - 💬 Ask me about ...
 - 📫 How to reach me: 20210022786@my.xu.edu.ph
 
+## ✅ Fun Fact About Me
+- I love playing Mobile Legends.
+- I love playing Roblox.
+- If the Music sounds good, then I love it.
+- It's better late than never.
+- Never Give Up.
+
 ## 💻 Tech Stack
 !My Skills: (https://skillicons.dev/icons?i=js,html,css,git,github,vscode) (https://skillicons.dev)
 - ChatGPT
