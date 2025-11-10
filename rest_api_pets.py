@@ -3,6 +3,7 @@ from flask_restful import Resource, Api, reqparse
 from flask_sqlalchemy import SQLAlchemy
 
 # --- 1. SETUP ---
+# Create the main Flask application instance
 app = Flask(__name__)
 # Configure SQLite database path
 app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///pets.db'
